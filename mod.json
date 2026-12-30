@@ -1,0 +1,9 @@
+{
+  "name": "missing-items-icon",
+  "displayName": "Missing Items Icon",
+  "author": "PizzaMan",
+  "description": "When a building stops because the core ran out of something, the missing items blink on top of it.",
+  "version": "1.0.0",
+  "minGameVersion": "160",
+  "hidden": true
+}
